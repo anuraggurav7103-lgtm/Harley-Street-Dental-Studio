@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Harley Street Dental Studio",
+  "image": "https://www.harleystreetdentalstudio.com/images/exterior.jpg",
+  "@id": "https://www.harleystreetdentalstudio.com",
+  "url": "https://www.harleystreetdentalstudio.com",
+  "telephone": "+44-20-7636-5981",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "52 Harley Street",
+    "addressLocality": "London",
+    "postalCode": "W1G 9PY",
+    "addressCountry": "UK"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 51.5196,
+    "longitude": -0.1466
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Friday",
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ],
+  "priceRange": "£££",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "631"
+  },
+  "employee": [
+    {
+      "@type": "Person",
+      "name": "Dr Mark Hughes",
+      "jobTitle": "Founder & Lead Clinician",
+      "description": "Specialist in cosmetic and restorative dentistry."
+    },
+    {
+       "@type": "Person",
+       "name": "Dr Adam Thorne",
+       "jobTitle": "Lead Clinician"
+    }
+  ]
+}
